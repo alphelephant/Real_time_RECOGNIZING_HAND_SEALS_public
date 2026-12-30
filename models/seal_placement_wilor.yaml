@@ -1,0 +1,381 @@
+meta:
+  persons:
+  - p01
+  - p02
+  - p03
+  - p04
+  - p06
+  landmarks_dir: landmarks_wilor
+rules:
+  rat:
+  - feature: wrist_dist
+    lo: 0.5948
+    hi: 1.6924
+    scale: 0.2766
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.1182
+    hi: 0.0603
+    scale: 0.1779
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -1.5408
+    hi: -0.3534
+    scale: 0.2867
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.5446
+    hi: 1.2111
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1424
+    hi: 0.2888
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  ox:
+  - feature: wrist_dist
+    lo: 0.8597
+    hi: 2.1156
+    scale: 0.2736
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.8192
+    hi: -0.5405
+    scale: 0.2512
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -1.4016
+    hi: -0.1077
+    scale: 0.3278
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.1744
+    hi: 0.8726
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1445
+    hi: 0.222
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  tiger:
+  - feature: wrist_dist
+    lo: 0.2082
+    hi: 1.0031
+    scale: 0.1668
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.0082
+    hi: -0.1689
+    scale: 0.1723
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.3138
+    hi: 0.3143
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: -0.0102
+    hi: 0.6692
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1467
+    hi: 0.2086
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  hare:
+  - feature: wrist_dist
+    lo: 1.2034
+    hi: 1.829
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.7943
+    hi: -0.9299
+    scale: 0.1976
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -1.0327
+    hi: -0.1449
+    scale: 0.2364
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.4678
+    hi: 1.0071
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.146
+    hi: 0.2183
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  dragon:
+  - feature: wrist_dist
+    lo: 0.0542
+    hi: 2.4033
+    scale: 0.5754
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -2.4033
+    hi: -0.0431
+    scale: 0.5752
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.3976
+    hi: 0.3777
+    scale: 0.1577
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.133
+    hi: 1.0862
+    scale: 0.2268
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1444
+    hi: 0.2109
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  snake:
+  - feature: wrist_dist
+    lo: 0.1932
+    hi: 1.1129
+    scale: 0.2298
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.1123
+    hi: -0.1951
+    scale: 0.2274
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.2961
+    hi: 0.2309
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.0773
+    hi: 0.6483
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1455
+    hi: 0.2157
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  horse:
+  - feature: wrist_dist
+    lo: 1.1398
+    hi: 2.8642
+    scale: 0.3315
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -2.8593
+    hi: -1.1294
+    scale: 0.3362
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.4955
+    hi: 0.2226
+    scale: 0.1618
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.5174
+    hi: 1.4087
+    scale: 0.1778
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.141
+    hi: 0.2316
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  ram:
+  - feature: wrist_dist
+    lo: 0.4015
+    hi: 1.0444
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.0468
+    hi: -0.2176
+    scale: 0.2213
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: 0.0618
+    hi: 0.7404
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.35
+    hi: 0.9152
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1443
+    hi: 0.2071
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  monkey:
+  - feature: wrist_dist
+    lo: 0.9145
+    hi: 1.9991
+    scale: 0.1937
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.948
+    hi: -0.8503
+    scale: 0.1899
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.7341
+    hi: -0.0707
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.213
+    hi: 0.7339
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1421
+    hi: 0.2378
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  bird:
+  - feature: wrist_dist
+    lo: 0.5859
+    hi: 2.8178
+    scale: 0.4997
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -2.8116
+    hi: -0.5773
+    scale: 0.4981
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.3779
+    hi: 0.3116
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.3955
+    hi: 1.3084
+    scale: 0.2346
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1435
+    hi: 0.2243
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  dog:
+  - feature: wrist_dist
+    lo: 0.3188
+    hi: 2.1517
+    scale: 0.4556
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -2.1653
+    hi: -0.234
+    scale: 0.4976
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.1116
+    hi: 0.6709
+    scale: 0.1646
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.1756
+    hi: 0.6836
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1281
+    hi: 0.4784
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much
+  boar:
+  - feature: wrist_dist
+    lo: 0.307
+    hi: 1.1617
+    scale: 0.15
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: dx
+    lo: -1.1588
+    hi: -0.3031
+    scale: 0.15
+    hint_high: Left / right position of the hands
+    hint_low: Left / right position of the hands
+  - feature: dy
+    lo: -0.2409
+    hi: 0.2754
+    scale: 0.15
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: center_dist
+    lo: 0.244
+    hi: 1.2558
+    scale: 0.2161
+    hint_high: Hands closer
+    hint_low: Hands further apart
+  - feature: min_contact
+    lo: -0.1454
+    hi: 0.1989
+    scale: 0.15
+    hint_high: Hands should touch
+    hint_low: Hands overlap too much

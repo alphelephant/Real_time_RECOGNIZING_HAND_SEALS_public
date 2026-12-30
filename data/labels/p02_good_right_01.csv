@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,765,no_seal:nothing
+765,4499,no_seal:good
+4499,4835,no_seal:nothing

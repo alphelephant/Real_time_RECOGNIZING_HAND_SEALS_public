@@ -1,0 +1,1461 @@
+meta:
+  persons:
+  - p01
+  - p02
+  - p03
+  - p04
+  - p06
+  landmarks_dir: landmarks_wilor
+rules:
+  rat:
+  - feature: L_curl_thumb
+    lo: -9.0925
+    hi: 123.1289
+    scale: 32.46
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: -40.3746
+    hi: 271.0493
+    scale: 70.08
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 20.3693
+    hi: 234.0899
+    scale: 36.53
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 132.3034
+    hi: 222.3302
+    scale: 16.09
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 95.884
+    hi: 240.6715
+    scale: 38.14
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -3.8271
+    hi: 112.1385
+    scale: 20.07
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 86.8039
+    hi: 248.8028
+    scale: 37.05
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 123.5436
+    hi: 230.943
+    scale: 21.23
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 150.5972
+    hi: 218.526
+    scale: 15.0
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 141.5266
+    hi: 217.1719
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.13
+    hi: 0.7702
+    scale: 0.2058
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1817
+    hi: 0.729
+    scale: 0.2295
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.2404
+    hi: 0.9729
+    scale: 0.2999
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0798
+    hi: 1.1393
+    scale: 0.311
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: 0.0851
+    hi: 1.1673
+    scale: 0.1967
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.0379
+    hi: 1.4325
+    scale: 0.3451
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: 0.1564
+    hi: 0.8613
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: 0.0136
+    hi: 0.6625
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1195
+    hi: 0.4997
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1117
+    hi: 0.3938
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  ox:
+  - feature: L_curl_thumb
+    lo: 2.4245
+    hi: 71.9081
+    scale: 15.0
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: -27.0434
+    hi: 149.9457
+    scale: 43.56
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 44.3432
+    hi: 136.5196
+    scale: 21.04
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: -5.6362
+    hi: 137.6329
+    scale: 27.56
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 4.7081
+    hi: 61.6893
+    scale: 15.0
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -0.6051
+    hi: 63.9471
+    scale: 15.0
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: -0.329
+    hi: 89.1103
+    scale: 18.85
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: -3.9445
+    hi: 157.9545
+    scale: 24.66
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 13.1634
+    hi: 99.0531
+    scale: 15.0
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 11.5492
+    hi: 71.5414
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1382
+    hi: 0.409
+    scale: 0.15
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: 0.0055
+    hi: 0.8137
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.0641
+    hi: 0.6076
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.1403
+    hi: 0.7656
+    scale: 0.2181
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.2362
+    hi: 0.7799
+    scale: 0.2564
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.129
+    hi: 0.5548
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.2017
+    hi: 0.889
+    scale: 0.2516
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.3015
+    hi: 1.1035
+    scale: 0.3693
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.2544
+    hi: 0.9399
+    scale: 0.3122
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1409
+    hi: 0.6307
+    scale: 0.1882
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  tiger:
+  - feature: L_curl_thumb
+    lo: 0.1607
+    hi: 103.966
+    scale: 21.2
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 1.388
+    hi: 69.0055
+    scale: 15.0
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: -4.389
+    hi: 132.1905
+    scale: 15.0
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 7.8433
+    hi: 208.933
+    scale: 31.99
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 45.0121
+    hi: 209.8185
+    scale: 28.39
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: 3.7796
+    hi: 79.1084
+    scale: 16.86
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: -4.087
+    hi: 59.376
+    scale: 15.0
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: -13.8406
+    hi: 133.0442
+    scale: 20.54
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 71.3426
+    hi: 183.1333
+    scale: 16.19
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 72.4928
+    hi: 163.6279
+    scale: 22.18
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1254
+    hi: 0.4041
+    scale: 0.15
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1308
+    hi: 0.4232
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1375
+    hi: 0.3615
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.1213
+    hi: 0.4026
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1227
+    hi: 0.4173
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1316
+    hi: 0.519
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1303
+    hi: 0.353
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1377
+    hi: 0.3884
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1092
+    hi: 0.5216
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1014
+    hi: 0.4552
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  hare:
+  - feature: L_curl_thumb
+    lo: -3.4729
+    hi: 53.1054
+    scale: 15.0
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 16.6903
+    hi: 180.4311
+    scale: 16.89
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 107.4125
+    hi: 201.7017
+    scale: 17.4
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 131.1024
+    hi: 222.167
+    scale: 19.11
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 127.6106
+    hi: 215.6
+    scale: 16.79
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -6.5408
+    hi: 88.0494
+    scale: 22.68
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 28.445
+    hi: 155.6317
+    scale: 21.1
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 31.0881
+    hi: 189.2938
+    scale: 29.82
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 20.9029
+    hi: 136.9228
+    scale: 23.98
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 15.1233
+    hi: 72.9623
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: 0.0498
+    hi: 0.6947
+    scale: 0.1534
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: 0.152
+    hi: 0.8949
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.0772
+    hi: 0.7741
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0737
+    hi: 0.8698
+    scale: 0.1973
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: 0.0437
+    hi: 0.9946
+    scale: 0.2255
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.113
+    hi: 0.4189
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1357
+    hi: 0.7359
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1046
+    hi: 0.4397
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.124
+    hi: 0.6849
+    scale: 0.1919
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.0725
+    hi: 0.5996
+    scale: 0.1517
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  dragon:
+  - feature: L_curl_thumb
+    lo: -3.7077
+    hi: 59.179
+    scale: 15.0
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: -19.4656
+    hi: 214.1162
+    scale: 63.75
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: -7.5392
+    hi: 201.2103
+    scale: 56.49
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: -2.8172
+    hi: 183.3829
+    scale: 49.15
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 10.3613
+    hi: 141.6469
+    scale: 15.0
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -0.9541
+    hi: 67.86
+    scale: 15.0
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: -2.305
+    hi: 180.0711
+    scale: 41.21
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: -8.6281
+    hi: 190.2145
+    scale: 46.03
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: -7.121
+    hi: 191.4153
+    scale: 49.38
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 8.4527
+    hi: 142.8226
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1286
+    hi: 0.4933
+    scale: 0.15
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1006
+    hi: 0.4214
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.0483
+    hi: 0.5023
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0161
+    hi: 0.4894
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1331
+    hi: 0.4202
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1286
+    hi: 0.5206
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1332
+    hi: 0.4473
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.0958
+    hi: 0.4929
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.0917
+    hi: 0.4825
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.13
+    hi: 0.6229
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  snake:
+  - feature: L_curl_thumb
+    lo: 14.5278
+    hi: 137.2691
+    scale: 21.41
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 102.1543
+    hi: 175.3366
+    scale: 15.0
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 107.7876
+    hi: 177.4951
+    scale: 15.32
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 96.6086
+    hi: 183.001
+    scale: 18.66
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 77.4228
+    hi: 202.0142
+    scale: 24.69
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: 23.5045
+    hi: 127.2373
+    scale: 15.0
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 94.6119
+    hi: 209.4637
+    scale: 25.81
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 102.7407
+    hi: 201.0243
+    scale: 22.97
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 108.6468
+    hi: 200.7349
+    scale: 21.13
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 97.0447
+    hi: 212.5693
+    scale: 22.34
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.143
+    hi: 0.4609
+    scale: 0.1571
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1893
+    hi: 0.5545
+    scale: 0.2097
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1178
+    hi: 0.4984
+    scale: 0.1506
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0769
+    hi: 0.5454
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1131
+    hi: 0.5268
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1283
+    hi: 0.4975
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1326
+    hi: 0.5547
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1317
+    hi: 0.5336
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1332
+    hi: 0.4498
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.111
+    hi: 0.4392
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  horse:
+  - feature: L_curl_thumb
+    lo: -26.374
+    hi: 162.8731
+    scale: 53.78
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: -4.1299
+    hi: 68.8606
+    scale: 15.0
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: -23.8078
+    hi: 205.7615
+    scale: 63.2
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: -15.1121
+    hi: 243.3078
+    scale: 62.38
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 11.2031
+    hi: 237.8118
+    scale: 37.63
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -26.5682
+    hi: 140.7917
+    scale: 42.59
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: -3.8397
+    hi: 58.7257
+    scale: 15.0
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 64.9108
+    hi: 211.4043
+    scale: 26.82
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 48.6143
+    hi: 250.8306
+    scale: 39.99
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 23.4829
+    hi: 255.8755
+    scale: 40.76
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1885
+    hi: 1.004
+    scale: 0.2569
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1347
+    hi: 0.2999
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1259
+    hi: 0.3209
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.1186
+    hi: 0.3608
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1159
+    hi: 0.3585
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1066
+    hi: 0.818
+    scale: 0.1984
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1347
+    hi: 0.3822
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1182
+    hi: 0.4424
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1203
+    hi: 0.559
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1245
+    hi: 0.5073
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  ram:
+  - feature: L_curl_thumb
+    lo: -0.5266
+    hi: 107.4165
+    scale: 22.38
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: -5.2934
+    hi: 70.002
+    scale: 15.0
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: -71.0037
+    hi: 250.9497
+    scale: 80.67
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 103.3596
+    hi: 211.7353
+    scale: 28.69
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 78.9313
+    hi: 234.3375
+    scale: 36.17
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: 6.9918
+    hi: 91.7744
+    scale: 17.1
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: -74.9917
+    hi: 287.1944
+    scale: 96.58
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 10.4663
+    hi: 227.9046
+    scale: 34.24
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 9.483
+    hi: 245.3195
+    scale: 40.31
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 90.8698
+    hi: 248.5459
+    scale: 39.09
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.2136
+    hi: 0.7426
+    scale: 0.2423
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.3082
+    hi: 1.6547
+    scale: 0.3788
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.6456
+    hi: 1.9232
+    scale: 0.6822
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.1285
+    hi: 0.452
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1349
+    hi: 0.2972
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1353
+    hi: 0.3198
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1281
+    hi: 0.4537
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1277
+    hi: 0.4894
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1272
+    hi: 0.5212
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1171
+    hi: 0.6041
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  monkey:
+  - feature: L_curl_thumb
+    lo: -0.034
+    hi: 74.6673
+    scale: 17.46
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 12.6492
+    hi: 96.5785
+    scale: 16.74
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 2.5453
+    hi: 77.6031
+    scale: 15.0
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 17.7789
+    hi: 93.1844
+    scale: 15.92
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 22.724
+    hi: 91.0588
+    scale: 15.0
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: 9.6605
+    hi: 68.6561
+    scale: 15.0
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 0.7861
+    hi: 79.7868
+    scale: 18.17
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 3.3712
+    hi: 63.6707
+    scale: 15.0
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 16.988
+    hi: 73.5075
+    scale: 15.0
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 12.9503
+    hi: 71.8784
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1885
+    hi: 0.683
+    scale: 0.2189
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.0411
+    hi: 0.7169
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.0287
+    hi: 0.7686
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0543
+    hi: 0.7159
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.0682
+    hi: 0.5877
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1078
+    hi: 0.6836
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1237
+    hi: 0.7614
+    scale: 0.2138
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1081
+    hi: 0.7587
+    scale: 0.1876
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.0402
+    hi: 0.6151
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1238
+    hi: 0.3836
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  bird:
+  - feature: L_curl_thumb
+    lo: -15.0828
+    hi: 79.5011
+    scale: 25.3
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 6.2553
+    hi: 83.575
+    scale: 15.52
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 9.6888
+    hi: 208.1558
+    scale: 31.45
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 11.2265
+    hi: 203.3825
+    scale: 33.22
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 14.0633
+    hi: 78.4624
+    scale: 15.0
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -17.8468
+    hi: 82.4082
+    scale: 27.23
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 9.5722
+    hi: 143.3162
+    scale: 18.47
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: -59.807
+    hi: 247.0135
+    scale: 74.54
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 12.6353
+    hi: 209.5787
+    scale: 34.97
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 9.6119
+    hi: 82.2911
+    scale: 15.0
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.126
+    hi: 0.3271
+    scale: 0.15
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.105
+    hi: 0.4465
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1279
+    hi: 0.4689
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.121
+    hi: 0.5327
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1269
+    hi: 0.3208
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1282
+    hi: 0.3408
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1216
+    hi: 0.4621
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1157
+    hi: 0.476
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.128
+    hi: 0.459
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1259
+    hi: 0.3447
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  dog:
+  - feature: L_curl_thumb
+    lo: -0.4364
+    hi: 65.8843
+    scale: 15.0
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 0.3218
+    hi: 81.5318
+    scale: 23.03
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 5.6395
+    hi: 83.7913
+    scale: 15.0
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 14.4122
+    hi: 65.1828
+    scale: 15.0
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 23.4353
+    hi: 79.0882
+    scale: 15.0
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: -6.4011
+    hi: 141.4755
+    scale: 30.18
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 55.1288
+    hi: 316.304
+    scale: 57.44
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 124.638
+    hi: 283.9047
+    scale: 32.14
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 118.9968
+    hi: 290.1885
+    scale: 32.0
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 93.9089
+    hi: 293.8358
+    scale: 41.04
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.144
+    hi: 0.9316
+    scale: 0.2212
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.2229
+    hi: 1.3187
+    scale: 0.3833
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1384
+    hi: 1.3225
+    scale: 0.3027
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.0544
+    hi: 1.1526
+    scale: 0.2135
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.203
+    hi: 1.0172
+    scale: 0.2668
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: 0.0884
+    hi: 1.0598
+    scale: 0.1728
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.0849
+    hi: 1.062
+    scale: 0.2711
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: 0.0757
+    hi: 0.8398
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: 0.1184
+    hi: 0.8029
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: 0.17
+    hi: 0.8259
+    scale: 0.1649
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand
+  boar:
+  - feature: L_curl_thumb
+    lo: -3.4361
+    hi: 97.3516
+    scale: 26.57
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: L_curl_index
+    lo: 27.4928
+    hi: 234.9666
+    scale: 44.86
+    hint_high: Straighten left index
+    hint_low: Bend left index
+  - feature: L_curl_middle
+    lo: 90.0814
+    hi: 209.7261
+    scale: 26.55
+    hint_high: Straighten left middle
+    hint_low: Bend left middle
+  - feature: L_curl_ring
+    lo: 103.0616
+    hi: 207.3043
+    scale: 23.09
+    hint_high: Straighten left ring
+    hint_low: Bend left ring
+  - feature: L_curl_pinky
+    lo: 103.8161
+    hi: 200.5526
+    scale: 22.27
+    hint_high: Straighten left pinky
+    hint_low: Bend left pinky
+  - feature: R_curl_thumb
+    lo: 4.0532
+    hi: 96.4065
+    scale: 21.49
+    hint_high: Straighten right thumb
+    hint_low: Bend right thumb
+  - feature: R_curl_index
+    lo: 29.3382
+    hi: 207.7378
+    scale: 23.06
+    hint_high: Straighten right index
+    hint_low: Bend right index
+  - feature: R_curl_middle
+    lo: 32.6434
+    hi: 190.8921
+    scale: 15.0
+    hint_high: Straighten right middle
+    hint_low: Bend right middle
+  - feature: R_curl_ring
+    lo: 52.9446
+    hi: 196.8388
+    scale: 15.0
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: R_curl_pinky
+    lo: 61.036
+    hi: 198.5092
+    scale: 18.08
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: tip_L_thumb
+    lo: -0.1396
+    hi: 0.288
+    scale: 0.15
+    hint_high: Move left thumb closer to right hand
+    hint_low: Move left thumb away from right hand
+  - feature: tip_L_index
+    lo: -0.1396
+    hi: 0.2736
+    scale: 0.15
+    hint_high: Move left index closer to right hand
+    hint_low: Move left index away from right hand
+  - feature: tip_L_middle
+    lo: -0.1339
+    hi: 0.3063
+    scale: 0.15
+    hint_high: Move left middle closer to right hand
+    hint_low: Move left middle away from right hand
+  - feature: tip_L_ring
+    lo: -0.1301
+    hi: 0.3641
+    scale: 0.15
+    hint_high: Move left ring closer to right hand
+    hint_low: Move left ring away from right hand
+  - feature: tip_L_pinky
+    lo: -0.1362
+    hi: 0.3165
+    scale: 0.15
+    hint_high: Move left pinky closer to right hand
+    hint_low: Move left pinky away from right hand
+  - feature: tip_R_thumb
+    lo: -0.1355
+    hi: 0.3552
+    scale: 0.15
+    hint_high: Move right thumb closer to left hand
+    hint_low: Move right thumb away from left hand
+  - feature: tip_R_index
+    lo: -0.1413
+    hi: 0.2983
+    scale: 0.15
+    hint_high: Move right index closer to left hand
+    hint_low: Move right index away from left hand
+  - feature: tip_R_middle
+    lo: -0.1397
+    hi: 0.351
+    scale: 0.15
+    hint_high: Move right middle closer to left hand
+    hint_low: Move right middle away from left hand
+  - feature: tip_R_ring
+    lo: -0.1325
+    hi: 0.4013
+    scale: 0.15
+    hint_high: Move right ring closer to left hand
+    hint_low: Move right ring away from left hand
+  - feature: tip_R_pinky
+    lo: -0.1274
+    hi: 0.3309
+    scale: 0.15
+    hint_high: Move right pinky closer to left hand
+    hint_low: Move right pinky away from left hand

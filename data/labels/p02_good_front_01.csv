@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,1816,no_seal:nothing
+1816,5601,no_seal:good
+5601,5970,no_seal:nothing

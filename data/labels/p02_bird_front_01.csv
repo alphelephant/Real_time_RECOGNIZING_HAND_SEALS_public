@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,907,no_seal:nothing
+907,1991,transition
+1991,8004,bird

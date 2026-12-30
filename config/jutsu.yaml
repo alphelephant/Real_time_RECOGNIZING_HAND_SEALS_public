@@ -1,0 +1,31 @@
+# Jutsu table: jutsu name -> ordered list of seals (names from config.SEALS).
+# Chinese: rat 子, ox 丑, tiger 寅, hare 卯, dragon 辰, snake 巳, horse 午, ram 未, monkey 申, bird 酉, dog 戌, boar 亥
+# fire
+火遁‧龍火: [snake, dragon, hare, tiger]      # 巳－辰－卯－寅
+火遁‧豪火球: [snake, ram, monkey, boar, horse, tiger]      # 巳－未－申－亥－午－寅
+#火遁‧豪龍火: [tiger] #寅
+火遁‧火龍炎彈: [ram, horse, snake, dragon, rat, ox, tiger]  #未－午－巳－辰－子－丑－寅
+火遁‧灰積燒: [snake, rat, tiger] #巳－子－寅
+火遁‧豪火滅矢: [rat, ox, dog, horse, boar, tiger] #子－丑－戌－午－亥－寅
+# water
+水遁‧水亂波: [dragon, ox, hare] #辰－丑－卯
+水遁．水牢: [snake, ram, horse, hare, ram, horse, hare] #巳－未－午－卯－未－午－卯
+水遁．水陣壁: [tiger, snake, tiger, snake, tiger, snake] #寅－巳－寅－巳－寅－巳
+水遁．大瀑布: [tiger, ox, monkey, hare, rat, boar, bird, ox, horse] #寅－丑－申－卯－子－亥－酉－丑－午
+# wind
+風遁·鐮鼬: [snake, dragon, bird] #巳-辰-酉
+風遁·突破: [dog, horse, bird] #戌-午-酉
+風遁·真空波: [rat, hare, dog] #子－卯－戌
+風遁·真空連波: [rat, snake, horse, dog] #子－巳－午－戌
+風遁·風塵之術: [horse, monkey, bird] #午-申-酉
+
+#earth
+土遁·追牙: [tiger, snake, dragon, dog] #寅－巳－辰－戌
+土遁·土流壁: [dragon, ram] #辰−未
+土遁·黃泉沼: [boar, tiger] #亥—寅
+土遁·土龍彈: [ram, horse, dragon, tiger] #未－午－辰－寅
+
+#thunder	
+雷遁·千鳥: [ox, hare, monkey] #丑-卯-申 
+雷遁·雷球: [bird, snake, monkey, ram] #酉-巳-申-未
+雷遁·雷葬雷之宴: [hare, boar, ram] #卯-亥-未

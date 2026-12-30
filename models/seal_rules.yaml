@@ -1,0 +1,548 @@
+meta:
+  persons:
+  - p01
+  - p02
+  - p03
+  - p04
+  angles:
+  - front
+  - left
+  - right
+  seed: 0
+  created: 2026-12-10 21:38
+  margin: 2.0
+  coverage_min: 0.9
+  retention_min: 0.9
+  max_rules: 8
+  min_gain: 0.01
+rules:
+  rat:
+  - feature: tip_R_pinky
+    lo: -0.1303
+    hi: 0.5096
+    scale: 0.09351
+    hint_high: right pinky should touch left hand
+    hint_low: right pinky too close to left hand
+  - feature: n_hands
+    lo: 2.0
+    hi: 2.0
+    scale: 1.0e-06
+    hint_high: Use one hand only
+    hint_low: Show both hands
+  - feature: tip_R_index
+    lo: 0.2432
+    hi: 1.2861
+    scale: 0.1447
+    hint_high: right index should touch left hand
+    hint_low: right index too close to left hand
+  - feature: min_curl_pinky
+    lo: 52.2095
+    hi: 296.8587
+    scale: 39.4
+    hint_high: Straighten pinky
+    hint_low: Bend pinky
+  - feature: max_spread_index_middle
+    lo: -10.2343
+    hi: 72.298
+    scale: 11.45
+    hint_high: Close index and middle
+    hint_low: Spread index and middle
+  - feature: dirs_dot
+    lo: 0.4492
+    hi: 1.2654
+    scale: 0.1349
+    hint_high: Direction of the hands
+    hint_low: Direction of the hands
+  ox:
+  - feature: tip_R_thumb
+    lo: -0.0837
+    hi: 0.4423
+    scale: 0.05993
+    hint_high: right thumb should touch left hand
+    hint_low: right thumb too close to left hand
+  - feature: tip_L_pinky
+    lo: -0.1559
+    hi: 0.5098
+    scale: 0.08556
+    hint_high: left pinky should touch right hand
+    hint_low: left pinky too close to right hand
+  - feature: R_curl_pinky
+    lo: -14.8255
+    hi: 100.2352
+    scale: 16.68
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: R_curl_ring
+    lo: -32.1961
+    hi: 113.4
+    scale: 23.75
+    hint_high: Straighten right ring
+    hint_low: Bend right ring
+  - feature: min_thumb_out
+    lo: -0.137
+    hi: 0.7568
+    scale: 0.1186
+    hint_high: Tuck thumb in
+    hint_low: Stick thumb out
+  - feature: R_spread_index_middle
+    lo: -44.9505
+    hi: 113.9355
+    scale: 23.02
+    hint_high: Close right index and middle
+    hint_low: Spread right index and middle
+  tiger:
+  - feature: n_hands
+    lo: 1.0
+    hi: 1.0
+    scale: 1.0e-06
+    hint_high: Use one hand only
+    hint_low: Show both hands
+  - feature: min_dir_y
+    lo: -1.1144
+    hi: -0.7753
+    scale: 0.05722
+    hint_high: Turn the hand (direction)
+    hint_low: Turn the hand (direction)
+  - feature: R_curl_pinky
+    lo: 7.2598
+    hi: 287.3718
+    scale: 48.1
+    hint_high: Straighten right pinky
+    hint_low: Bend right pinky
+  - feature: min_curl_index
+    lo: -2.2741
+    hi: 62.5785
+    scale: 10.43
+    hint_high: Straighten index
+    hint_low: Bend index
+  hare:
+  - feature: tip_L_pinky
+    lo: 0.6371
+    hi: 1.6138
+    scale: 0.1341
+    hint_high: left pinky should touch right hand
+    hint_low: left pinky too close to right hand
+  - feature: dirs_dot
+    lo: -1.0837
+    hi: -0.6643
+    scale: 0.06063
+    hint_high: Direction of the hands
+    hint_low: Direction of the hands
+  - feature: min_dir_x
+    lo: -1.0641
+    hi: -0.8748
+    scale: 0.03207
+    hint_high: Turn the hand (direction)
+    hint_low: Turn the hand (direction)
+  - feature: R_spread_index_middle
+    lo: -5.7586
+    hi: 25.3744
+    scale: 3.256
+    hint_high: Close right index and middle
+    hint_low: Spread right index and middle
+  - feature: max_spread_ring_pinky
+    lo: -21.1964
+    hi: 70.6589
+    scale: 14.39
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: max_curl_middle
+    lo: 133.5021
+    hi: 237.7415
+    scale: 17.12
+    hint_high: Straighten middle
+    hint_low: Bend middle
+  - feature: max_ext_index
+    lo: 1.5043
+    hi: 2.6619
+    scale: 0.159
+    hint_high: Bend index
+    hint_low: Straighten index
+  - feature: tip_R_pinky
+    lo: -0.3343
+    hi: 0.8316
+    scale: 0.191
+    hint_high: right pinky should touch left hand
+    hint_low: right pinky too close to left hand
+  dragon:
+  - feature: tip_L_index
+    lo: -0.1124
+    hi: 0.4759
+    scale: 0.07908
+    hint_high: left index should touch right hand
+    hint_low: left index too close to right hand
+  - feature: max_dir_y
+    lo: -0.635
+    hi: 0.5209
+    scale: 0.16
+    hint_high: Turn the hand (direction)
+    hint_low: Turn the hand (direction)
+  - feature: max_curl_thumb
+    lo: -7.5725
+    hi: 52.7575
+    scale: 7.601
+    hint_high: Straighten thumb
+    hint_low: Bend thumb
+  - feature: R_normal_y
+    lo: -0.5104
+    hi: 0.625
+    scale: 0.1406
+    hint_high: Turn right palm (facing)
+    hint_low: Turn right palm (facing)
+  - feature: L_spread_index_middle
+    lo: -14.0666
+    hi: 32.6361
+    scale: 7.608
+    hint_high: Close left index and middle
+    hint_low: Spread left index and middle
+  - feature: tip_R_thumb
+    lo: -0.3743
+    hi: 0.8385
+    scale: 0.2012
+    hint_high: right thumb should touch left hand
+    hint_low: right thumb too close to left hand
+  - feature: max_spread_ring_pinky
+    lo: -19.5241
+    hi: 99.972
+    scale: 16.97
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  snake:
+  - feature: max_dir_y
+    lo: -1.0667
+    hi: -0.8239
+    scale: 0.03389
+    hint_high: Turn the hand (direction)
+    hint_low: Turn the hand (direction)
+  - feature: min_curl_index
+    lo: 47.8206
+    hi: 267.9334
+    scale: 31.03
+    hint_high: Straighten index
+    hint_low: Bend index
+  - feature: max_spread_index_middle
+    lo: -12.4146
+    hi: 47.729
+    scale: 8.816
+    hint_high: Close index and middle
+    hint_low: Spread index and middle
+  horse:
+  - feature: tip_L_index
+    lo: -0.0803
+    hi: 0.2526
+    scale: 0.05031
+    hint_high: left index should touch right hand
+    hint_low: left index too close to right hand
+  - feature: n_hands
+    lo: 2.0
+    hi: 2.0
+    scale: 1.0e-06
+    hint_high: Use one hand only
+    hint_low: Show both hands
+  - feature: max_spread_ring_pinky
+    lo: -3.5785
+    hi: 37.0089
+    scale: 5.488
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: R_spread_thumb_index
+    lo: -17.1788
+    hi: 38.976
+    scale: 9.311
+    hint_high: Close right thumb and index
+    hint_low: Spread right thumb and index
+  - feature: max_spread_middle_ring
+    lo: -15.6564
+    hi: 57.5916
+    scale: 11.92
+    hint_high: Close middle and ring
+    hint_low: Spread middle and ring
+  - feature: tip_R_index
+    lo: -0.0833
+    hi: 0.3063
+    scale: 0.05184
+    hint_high: right index should touch left hand
+    hint_low: right index too close to left hand
+  ram:
+  - feature: max_dir_y
+    lo: -1.0897
+    hi: -0.7881
+    scale: 0.04491
+    hint_high: Turn the hand (direction)
+    hint_low: Turn the hand (direction)
+  - feature: max_curl_middle
+    lo: -10.5094
+    hi: 116.7662
+    scale: 12.53
+    hint_high: Straighten middle
+    hint_low: Bend middle
+  - feature: min_curl_ring
+    lo: 42.5802
+    hi: 278.4983
+    scale: 38.0
+    hint_high: Straighten ring
+    hint_low: Bend ring
+  - feature: max_curl_index
+    lo: -8.7014
+    hi: 66.4688
+    scale: 9.486
+    hint_high: Straighten index
+    hint_low: Bend index
+  - feature: min_spread_index_middle
+    lo: -6.2789
+    hi: 19.6826
+    scale: 3.498
+    hint_high: Close index and middle
+    hint_low: Spread index and middle
+  monkey:
+  - feature: R_normal_y
+    lo: 0.6105
+    hi: 1.1253
+    scale: 0.06328
+    hint_high: Turn right palm (facing)
+    hint_low: Turn right palm (facing)
+  - feature: L_normal_y
+    lo: -0.1173
+    hi: 1.4791
+    scale: 0.2452
+    hint_high: Turn left palm (facing)
+    hint_low: Turn left palm (facing)
+  - feature: L_spread_index_middle
+    lo: -5.8057
+    hi: 20.2408
+    scale: 3.546
+    hint_high: Close left index and middle
+    hint_low: Spread left index and middle
+  - feature: max_curl_ring
+    lo: -2.1024
+    hi: 70.9315
+    scale: 10.82
+    hint_high: Straighten ring
+    hint_low: Bend ring
+  - feature: max_curl_thumb
+    lo: -4.9088
+    hi: 51.2784
+    scale: 8.086
+    hint_high: Straighten thumb
+    hint_low: Bend thumb
+  - feature: R_spread_ring_pinky
+    lo: -6.4258
+    hi: 29.3752
+    scale: 3.769
+    hint_high: Close right ring and pinky
+    hint_low: Spread right ring and pinky
+  - feature: L_dir_y
+    lo: -0.6675
+    hi: 0.5737
+    scale: 0.2046
+    hint_high: Turn left hand (direction)
+    hint_low: Turn left hand (direction)
+  bird:
+  - feature: tip_L_pinky
+    lo: -0.1361
+    hi: 0.4302
+    scale: 0.07707
+    hint_high: left pinky should touch right hand
+    hint_low: left pinky too close to right hand
+  - feature: n_hands
+    lo: 2.0
+    hi: 2.0
+    scale: 1.0e-06
+    hint_high: Use one hand only
+    hint_low: Show both hands
+  - feature: max_curl_pinky
+    lo: 12.0734
+    hi: 74.6084
+    scale: 8.69
+    hint_high: Straighten pinky
+    hint_low: Bend pinky
+  - feature: min_curl_index
+    lo: 1.7683
+    hi: 92.5939
+    scale: 11.73
+    hint_high: Straighten index
+    hint_low: Bend index
+  - feature: tip_R_index
+    lo: -0.2273
+    hi: 0.7293
+    scale: 0.1299
+    hint_high: right index should touch left hand
+    hint_low: right index too close to left hand
+  - feature: L_spread_middle_ring
+    lo: -35.7417
+    hi: 93.0785
+    scale: 20.0
+    hint_high: Close left middle and ring
+    hint_low: Spread left middle and ring
+  dog:
+  - feature: L_normal_y
+    lo: -1.1378
+    hi: -0.6566
+    scale: 0.0736
+    hint_high: Turn left palm (facing)
+    hint_low: Turn left palm (facing)
+  - feature: dy
+    lo: -0.4635
+    hi: 1.3871
+    scale: 0.2345
+    hint_high: Right hand higher (or left lower)
+    hint_low: Right hand lower (or left higher)
+  - feature: R_normal_y
+    lo: 0.3071
+    hi: 1.3112
+    scale: 0.1565
+    hint_high: Turn right palm (facing)
+    hint_low: Turn right palm (facing)
+  - feature: max_spread_ring_pinky
+    lo: -15.9801
+    hi: 47.3455
+    scale: 10.27
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: max_spread_index_middle
+    lo: -12.1768
+    hi: 43.1969
+    scale: 7.542
+    hint_high: Close index and middle
+    hint_low: Spread index and middle
+  - feature: L_curl_thumb
+    lo: -0.0223
+    hi: 38.5037
+    scale: 4.406
+    hint_high: Straighten left thumb
+    hint_low: Bend left thumb
+  - feature: min_thumb_out
+    lo: -0.0935
+    hi: 0.9445
+    scale: 0.1374
+    hint_high: Tuck thumb in
+    hint_low: Stick thumb out
+  boar:
+  - feature: R_spread_index_middle
+    lo: -7.506
+    hi: 23.0265
+    scale: 4.239
+    hint_high: Close right index and middle
+    hint_low: Spread right index and middle
+  - feature: max_spread_middle_ring
+    lo: -10.0958
+    hi: 28.3191
+    scale: 5.627
+    hint_high: Close middle and ring
+    hint_low: Spread middle and ring
+  - feature: min_normal_y
+    lo: -0.7453
+    hi: 0.5031
+    scale: 0.1911
+    hint_high: Turn the palm (facing)
+    hint_low: Turn the palm (facing)
+  - feature: max_spread_ring_pinky
+    lo: -7.143
+    hi: 30.7057
+    scale: 5.387
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: R_spread_middle_ring
+    lo: -5.5887
+    hi: 17.4979
+    scale: 3.316
+    hint_high: Close right middle and ring
+    hint_low: Spread right middle and ring
+  - feature: min_normal_x
+    lo: -0.9159
+    hi: 1.9492
+    scale: 0.4791
+    hint_high: Turn the palm (facing)
+    hint_low: Turn the palm (facing)
+  ya:
+  - feature: abs_dy
+    lo: -0.179
+    hi: 0.5723
+    scale: 0.09376
+    hint_high: Hands at the same height
+    hint_low: One hand above the other
+  - feature: L_spread_index_middle
+    lo: -22.5915
+    hi: 57.6393
+    scale: 11.86
+    hint_high: Close left index and middle
+    hint_low: Spread left index and middle
+  - feature: max_curl_middle
+    lo: 0.2
+    hi: 179.9462
+    scale: 11.1
+    hint_high: Straighten middle
+    hint_low: Bend middle
+  - feature: max_spread_ring_pinky
+    lo: -32.3054
+    hi: 77.0506
+    scale: 17.37
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: R_thumb_out
+    lo: -0.135
+    hi: 1.2182
+    scale: 0.182
+    hint_high: Tuck right thumb in
+    hint_low: Stick right thumb out
+  - feature: L_normal_x
+    lo: -0.4834
+    hi: 1.3967
+    scale: 0.2475
+    hint_high: Turn left palm (facing)
+    hint_low: Turn left palm (facing)
+  - feature: max_normal_y
+    lo: -0.9686
+    hi: 0.9439
+    scale: 0.2024
+    hint_high: Turn the palm (facing)
+    hint_low: Turn the palm (facing)
+  good:
+  - feature: abs_dy
+    lo: -0.4078
+    hi: 0.7351
+    scale: 0.2066
+    hint_high: Hands at the same height
+    hint_low: One hand above the other
+  - feature: R_normal_y
+    lo: -0.3236
+    hi: 0.4187
+    scale: 0.09309
+    hint_high: Turn right palm (facing)
+    hint_low: Turn right palm (facing)
+  - feature: min_curl_index
+    lo: 17.01
+    hi: 318.445
+    scale: 30.85
+    hint_high: Straighten index
+    hint_low: Bend index
+  - feature: min_spread_index_middle
+    lo: -8.7843
+    hi: 40.6929
+    scale: 7.184
+    hint_high: Close index and middle
+    hint_low: Spread index and middle
+  - feature: min_normal_y
+    lo: -0.4226
+    hi: 0.3285
+    scale: 0.08942
+    hint_high: Turn the palm (facing)
+    hint_low: Turn the palm (facing)
+  - feature: max_spread_ring_pinky
+    lo: -25.7667
+    hi: 71.3139
+    scale: 15.37
+    hint_high: Close ring and pinky
+    hint_low: Spread ring and pinky
+  - feature: R_normal_x
+    lo: -0.8015
+    hi: 1.8885
+    scale: 0.4449
+    hint_high: Turn right palm (facing)
+    hint_low: Turn right palm (facing)
+  - feature: L_curl_index
+    lo: 30.8759
+    hi: 331.1676
+    scale: 31.16
+    hint_high: Straighten left index
+    hint_low: Bend left index

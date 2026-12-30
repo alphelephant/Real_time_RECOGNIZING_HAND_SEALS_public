@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,913,no_seal:nothing
+913,1862,transition
+1862,3635,rat
+3635,4197,transition
+4197,4764,no_seal:nothing

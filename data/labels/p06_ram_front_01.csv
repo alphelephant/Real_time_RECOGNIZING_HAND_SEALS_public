@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,1549,no_seal:nothing
+1549,2398,transition
+2398,5326,ram
+5326,6062,transition
+6062,6190,no_seal:nothing

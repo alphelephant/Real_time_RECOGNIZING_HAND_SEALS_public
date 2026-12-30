@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,463,no_seal:nothing
+463,1520,transition
+1520,4431,dragon
+4431,4687,transition
+4687,4993,no_seal:nothing

@@ -1,0 +1,5 @@
+start_ms,end_ms,label
+0,1688,transition
+1688,4801,boar
+4801,5711,transition
+5711,5842,no_seal:nothing

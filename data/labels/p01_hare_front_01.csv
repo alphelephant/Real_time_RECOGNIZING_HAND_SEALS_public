@@ -1,0 +1,5 @@
+start_ms,end_ms,label
+0,1137,transition
+1137,3200,hare
+3200,3792,transition
+3792,4033,no_seal:nothing

@@ -1,0 +1,11 @@
+# FSM parameters (src/tracker.py SealTracker, src/jutsu.py JutsuMatcher). First guesses: tune live.
+
+tracker:
+  enter: 0.6          # a seal must be the top class with probability >= this to start a hold
+  exit: 0.4           # a started hold continues while the seal stays top and >= this (hysteresis)
+  min_hold_ms: 150    # hold this long -> one SealEvent
+  release_ms: 150     # after an event, the same seal counts again only after being < exit this long
+                      # (holding one seal gives one event, not 巳－巳－巳)
+
+matcher:
+  timeout_ms: 3000    # more than this between two confirmed seals -> the sequence starts over

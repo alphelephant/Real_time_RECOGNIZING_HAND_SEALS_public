@@ -1,0 +1,41 @@
+# Continuous jutsu recordings for system-level evaluation (src/record_sequence.py).
+# Each take: one whole jutsu performed at normal speed, hands NOT lowered between seals.
+# `name` must be a key of config/jutsu.yaml; the seal order is read from there.
+# The first 4 cover all 12 seals (3, 3, 6 and 7 seals; fireball has both tiger and ram);
+# windstorm adds a jutsu that starts with horse.
+
+guide_flip: true        # show the guide pictures flipped (the source photo is mirrored); M toggles
+countdown_s: 3          # countdown after pressing SPACE
+max_record_s: 25        # recording stops by itself after this long
+reps: 3                 # target takes per (jutsu, angle)
+angles: [front]
+
+jutsu:
+  - {id: chidori, name: 雷遁·千鳥}      # ox hare monkey
+  - {id: breakthrough, name: 風遁·突破}      # dog horse bird
+  - {id: fireball, name: 火遁‧豪火球}      # snake ram monkey boar horse tiger
+  - {id: dragonflame, name: 火遁‧火龍炎彈}      # ram horse snake dragon rat ox tiger
+  - {id: windstorm, name: 風遁·風塵之術}      # horse monkey bird
+
+# Deliberate mistakes, for tuning config/score.yaml: the jutsu is done ONE thing wrong, on purpose,
+# but still close enough that the classifier may recognise the seal. A good score rejects these
+# (結印失敗) while passing the correct takes above. One mistake per take, everything else right.
+#   id     lowercase letters / digits (goes in the file name: p04_seq_<jutsu>-<id>_front_01)
+#   jutsu  an id from the list above
+#   seal   the seal done wrong (must be in that jutsu), or omitted when the whole jutsu is
+#   say    what to do wrong, shown on screen while recording
+mistake_reps: 2         # target takes per mistake
+mistakes:
+  # hands in the wrong place (placement ranges)
+  - {id: apart, jutsu: windstorm, seal: horse, say: 兩手分開約一個拳頭，其他照做}
+  - {id: ramlevel, jutsu: fireball, seal: ram, say: 兩手上下對齊，不要錯開}
+  - {id: depth, jutsu: breakthrough, seal: horse, say: 兩手一前一後錯開}
+  # one finger / one hand shape wrong (hand shape ranges, rules)
+  - {id: birdthumb, jutsu: breakthrough, seal: bird, say: 拇指朝上}
+  - {id: thumbsoff, jutsu: windstorm, seal: horse, say: 兩手拇指不要碰在一起}
+  - {id: pinky, jutsu: chidori, seal: ox, say: 小指伸直不要彎}
+  - {id: spread, jutsu: chidori, seal: monkey, say: 手指張開不要併攏}
+  # the whole jutsu done badly (jutsu score: best stretch, average, speed)
+  - {id: half, jutsu: windstorm, say: 每個印只做到一半就換下一個}
+  - {id: slow, jutsu: breakthrough, say: 每個印停 3 到 4 秒才換}
+  - {id: onebad, jutsu: chidori, seal: hare, say: 這個印隨便亂做，兩手還是靠在一起}

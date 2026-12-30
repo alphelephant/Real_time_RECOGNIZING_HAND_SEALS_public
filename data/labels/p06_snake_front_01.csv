@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,1295,no_seal:nothing
+1295,2223,transition
+2223,4095,snake
+4095,4959,transition
+4959,5729,no_seal:nothing

@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,399,no_seal:nothing
+399,960,transition
+960,4223,dog
+4223,4735,transition
+4735,4833,no_seal:nothing

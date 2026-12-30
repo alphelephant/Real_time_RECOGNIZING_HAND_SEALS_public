@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,691,no_seal:nothing
+691,1818,transition
+1818,3589,no_seal:good
+3589,3890,transition
+3890,4329,no_seal:nothing

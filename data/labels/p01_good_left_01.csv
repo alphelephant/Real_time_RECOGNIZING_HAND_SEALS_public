@@ -1,0 +1,5 @@
+start_ms,end_ms,label
+0,207,no_seal:nothing
+207,544,transition
+544,1999,no_seal:good
+1999,2673,no_seal:nothing

@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,346,no_seal:nothing
+346,1470,transition
+1470,3850,no_seal:good
+3850,4326,transition
+4326,4717,no_seal:nothing

@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,1124,no_seal:nothing
+1124,2201,transition
+2201,4579,horse
+4579,5099,transition
+5099,8047,no_seal:nothing

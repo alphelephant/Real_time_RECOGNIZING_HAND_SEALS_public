@@ -1,0 +1,51 @@
+# Recording script for collect.py: prompt order, repetitions per seal, and hold duration.
+
+countdown_s: 3          # countdown after pressing SPACE
+max_record_s: 8         # recording stops by itself after this long
+hold_hint_s: 1          # what the prompt asks for: hold the seal about this long
+reps_per_angle: 2       # target takes per (item, angle); 3 angles x 2 = 6 takes per item
+
+angles:
+  - name: front
+    hint: "Face the camera"
+  - name: left
+    hint: "Turn your body ~30 deg to your left"
+  - name: right
+    hint: "Turn your body ~30 deg to your right"
+
+# Automatic hold detection (labels.find_hold). Starting guesses: tune after the first
+# recordings by watching the motion meter at the bottom of the window.
+motion:
+  lag_ms: 150            # compare each frame with the frame this much earlier
+  still_threshold: 0.6   # palm lengths per second; below = "still"
+  smooth_frames: 5       # running median window
+  min_hold_ms: 300       # a hold must last at least this long
+  max_gap_ms: 150        # fill short non-still gaps inside a hold (hand flicker)
+
+# Every take is labelled [nothing][transition][label][transition][nothing]  (nothing = no_seal:nothing:
+# hands not in view, or e.g. a hand going to / coming from the SPACE key; trimmed with , . in review)
+# kind: seal  -> auto-detect the still hold; the rest of the hands-visible stretch is `transition`
+# kind: whole -> the whole hands-visible stretch gets `label` (adjustable in review)
+items:
+  - {name: rat,    kind: seal}
+  - {name: ox,     kind: seal}
+  - {name: tiger,  kind: seal}
+  - {name: hare,   kind: seal}
+  - {name: dragon, kind: seal}
+  - {name: snake,  kind: seal}
+  - {name: horse,  kind: seal}
+  - {name: ram,    kind: seal}
+  - {name: monkey, kind: seal}
+  - {name: bird,   kind: seal}
+  - {name: dog,    kind: seal}
+  - {name: boar,   kind: seal}
+  # Non-seal gestures (list still to be decided with the team)
+  - {name: ya,           kind: whole, label: "no_seal:ya",           hint: "Make a V sign with both hands and hold"}
+  - {name: good,         kind: whole, label: "no_seal:good",         hint: "Give a thumbs up and hold"}
+  - {name: random,       kind: whole, label: "no_seal:random",       hint: "Move your hands around freely (not a seal)"}
+  # Hard negatives: look like (half) a seal but are not one. Every "no_seal:<name>" counts as no_seal.
+  - {name: lone_left,    kind: whole, label: "no_seal:lone_left",    hint: "LEFT hand only: seal-like shapes (tiger, ram, monkey, rat...)"}
+  - {name: lone_right,   kind: whole, label: "no_seal:lone_right",   hint: "RIGHT hand only: seal-like shapes (tiger, ram, monkey, rat...)"}
+  - {name: far_apart,    kind: whole, label: "no_seal:far_apart",    hint: "Seal hand shapes, but hands far apart (dog, rat, bird...)"}
+  - {name: wrong_pair,   kind: whole, label: "no_seal:wrong_pair",   hint: "One hand in a seal shape, the other doing something else"}
+  - {name: daily,        kind: whole, label: "no_seal:daily",        hint: "Everyday moves: touch face, scratch head, fix hair, wave"}

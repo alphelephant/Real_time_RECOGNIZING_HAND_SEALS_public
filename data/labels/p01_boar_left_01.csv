@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,335,no_seal:nothing
+335,1040,transition
+1040,3808,boar
+3808,4144,transition
+4144,4305,no_seal:nothing

@@ -1,0 +1,11 @@
+document/
+
+CLAUDE.md
+
+data/raw/*
+data/vedio/*
+!data/raw/.gitkeep
+__pycache__/
+
+# jutsu recordings (record_sequence.py): the videos show faces, keep them local
+data/sequences/raw/*

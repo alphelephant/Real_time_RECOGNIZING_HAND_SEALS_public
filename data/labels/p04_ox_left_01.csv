@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,298,no_seal:nothing
+298,1423,transition
+1423,5229,ox
+5229,5536,transition
+5536,6230,no_seal:nothing

@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,475,no_seal:nothing
+475,520,transition
+520,8041,no_seal:random

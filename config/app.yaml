@@ -1,0 +1,15 @@
+# Defaults for src/app.py and src/cnn_live.py, per hand tracker (--tracker).
+# --model and --rules override them. Paths are relative to the repo root.
+#
+# A model must be trained on the same landmarks as the tracker it runs with: app.py checks the
+# source stored in the model file and refuses a mismatch (unless --force).
+
+models:                     # <tracker>: <classifier kind (classifier.CLASSIFIERS)>: <model file>
+  mediapipe:
+    cnn: models/cnn_w500_mediapipe.pt    # 2026-12-14: p01-p04 + p06, cnn_w500_sidelone's settings, 5 epochs
+  wilor:
+    cnn: models/cnn_w500_wilor.pt
+
+rules:                      # verifier rules (verify.py --save); a missing file = no verifier
+  mediapipe: models/seal_rules.yaml
+  wilor: models/seal_rules_wilor.yaml

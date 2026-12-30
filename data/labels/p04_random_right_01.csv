@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,778,no_seal:nothing
+778,3369,no_seal:random
+3369,4673,no_seal:nothing

@@ -1,0 +1,15 @@
+# Per-seal settings for choosing the verifier's rules (src/verify.py). Seals not listed, and
+# settings not given, use the command line's settings (default: --margin 0.25, max 12 rules...).
+# Used by `python src/verify.py ... --save models/seal_rules*.yaml` and by its test; the demo
+# only reads the saved rules file, so save the rules again after changing this file.
+#
+#   require:  features that always become rules for this seal (range still from the data, so
+#             it stays fair to new people). verify.py warns if real seals often fail one.
+#   exclude:  features never used for this seal.
+#   margin, max_rules, coverage_min, retention_min, min_gain: this seal's own value.
+#
+# Feature names and their hints: python src/verify.py --list-features
+# e.g. tip_R_middle = distance from the right middle fingertip to the left hand (palm lengths).
+
+rat:
+  require: [tip_R_middle]       # right middle fingertip stays near the left hand

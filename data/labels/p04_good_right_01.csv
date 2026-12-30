@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,216,no_seal:nothing
+216,2249,no_seal:good
+2249,3160,no_seal:nothing

@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,434,no_seal:nothing
+434,2164,transition
+2164,4976,dog
+4976,5447,transition
+5447,5712,no_seal:nothing

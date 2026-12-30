@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,432,no_seal:nothing
+432,2224,transition
+2224,5473,bird
+5473,6272,transition
+6272,6465,no_seal:nothing

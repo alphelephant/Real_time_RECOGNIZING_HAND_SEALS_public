@@ -1,0 +1,4 @@
+start_ms,end_ms,label
+0,819,no_seal:nothing
+819,1944,transition
+1944,8001,snake

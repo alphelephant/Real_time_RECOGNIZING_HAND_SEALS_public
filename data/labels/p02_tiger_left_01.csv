@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,501,no_seal:nothing
+501,3503,transition
+3503,5771,tiger
+5771,7105,transition
+7105,7273,no_seal:nothing

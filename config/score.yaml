@@ -1,0 +1,61 @@
+# Every number that decides a score: the coaching score of a seal, a jutsu's pass / fail, and the
+# jutsu lessons (src/coach.py, src/lesson.py read it at start). Change a value and restart the app;
+# nothing needs retraining (except `ranges`, see there). How the score is computed, with what each
+# value did on the recordings: docs/coaching.md 「分數怎麼算」.
+# Which seals are recognised at all (and so can be scored) is config/tracker.yaml, not this file.
+# The tests use their own copy (tests/score_config.yaml), so a change here does not break them;
+# tests/test_coach.py checks only that this file is complete and sensible.
+
+frame:                     # one frame's score of a seal, 0-100 (coach.score)
+  w_rules: 0.6             # share of the seal's rules; the rest is the classifier's probability, so a
+                           # pose the classifier does not recognise gets at most 100 * w_rules
+  w_worst: 0.5             # share of the rules part that is the worst rule, the rest their mean: one
+                           # clearly wrong part costs up to 100 * w_rules * w_worst (0 = mean only)
+  full_iqr: 2.0            # a rule (and a placement / hand shape range) gives 1 inside its range,
+                           # 0 this many IQRs outside, linear between. Smaller = stricter
+  placement_cap: 0.4       # hands completely out of place: the score is at most 100 * this
+  shape_cap: 0.5           # a finger completely out of the seal's hand shape: at most 100 * this
+  verifier_window_ms: 400  # each feature is its median over this long, so one odd frame does not count
+
+grades:                    # coaching grades, and the colours of the seal scores on screen
+  good: 85                 # 很好 (green, no hints) from here
+  pass: 75                 # 再調整 (orange) from here, 要修正 (red) below. Also a jutsu's pass mark:
+                           # the jutsu score (rounded, as shown) must reach it, or 結印失敗
+
+jutsu:                     # a completed jutsu (coach.JutsuJudge)
+  best_window_ms: 300      # each seal scores its best stretch this long while held (and the coaching
+                           # mode's best score is the same); longer = steadier holds needed
+  settle_ms: 700           # the last seal is judged only once held this long (from its start), unless let
+                           # go: before that its score is of the hands still coming into it.
+                           # 700 = verifier_window_ms + best_window_ms: one stretch measured on the hold alone
+  grace_ms: 1000           # below the pass mark, the last seal may still be held this long (after it was
+                           # recognised) to fix it
+  let_go_ms: 250           # ... it counts as let go after this long below the tracker's exit probability
+  pose: worst              # the jutsu's pose score: its weakest seal (worst) or its seals' average (mean).
+                           # With mean one sloppy seal is averaged away, and a fast jutsu with it beats a
+                           # slow, correct one; worst stops that (docs/coaching.md)
+
+speed:                     # a jutsu's time is all its seal times added up (first seal held .. last recognised)
+  weight: 0.35              # jutsu score = (1 - weight) * pose (jutsu: pose) + weight * speed,
+                           # so a slow jutsu loses up to 100 * weight points (0 = time does not count)
+  fast_s: 1.0              # seconds a seal, on average: this or less gives speed 100 ...
+  slow_s: 3.0              # ... this or more gives 0, linear between
+                           # 2026-12-21, recorded takes (definition as now: duration / seals): correct ones
+                           # 0.8 (p01) .. 2.5 s (p04) a seal, at most 3.2 s; the deliberately slow ones 4.3 s.
+                           # weight 0.3 is the least that fails a perfect but very slow jutsu (0.7 * 100 < 75);
+                           # 1.0 / 3.0 marked p03 / p04's own pace down to speed ~0
+
+lesson:                    # coaching mode, jutsu lessons (src/lesson.py); the test part uses `jutsu` above
+  learn_score: 100         # learn: hold the seal at this score (as shown, rounded) ...
+  hold_ms: 300             # ... for this long (its median) to go on to the next seal
+  pause_ms: 700            # after a seal is learned, this long before the next one is scored
+
+ranges:                    # how the placement and hand shape ranges are made from the recordings. Used
+                           # only when they are made again (python src/coach.py --save ..., see
+                           # docs/coaching.md): changing these alone changes nothing in the app.
+                           # The rules' own ranges come from src/verify.py (config/verify_rules.yaml).
+  margin_iqr: 1.0          # each range is the recordings' 2.5%-97.5% widened by this many IQRs each side
+  min_iqr: 0.15            # palm lengths: the smallest IQR used, so a very steady feature is not too strict
+  min_iqr_curl: 15.0       # degrees: the same for a finger's curl
+  min_frames: 20           # a seal (a feature) gets a range only with this many frames ...
+  min_persons: 3           # ... from at least this many persons

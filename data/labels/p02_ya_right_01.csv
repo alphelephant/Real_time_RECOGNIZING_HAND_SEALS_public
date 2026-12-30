@@ -1,0 +1,5 @@
+start_ms,end_ms,label
+0,1601,transition
+1601,2735,no_seal:ya
+2735,4202,transition
+4202,4537,no_seal:nothing

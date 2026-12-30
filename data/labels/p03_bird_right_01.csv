@@ -1,0 +1,6 @@
+start_ms,end_ms,label
+0,382,no_seal:nothing
+382,2937,transition
+2937,5838,bird
+5838,6313,transition
+6313,6531,no_seal:nothing

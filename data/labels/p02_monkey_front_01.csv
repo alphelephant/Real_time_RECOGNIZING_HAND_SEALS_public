@@ -1,0 +1,5 @@
+start_ms,end_ms,label
+0,1382,transition
+1382,6531,monkey
+6531,7268,transition
+7268,7655,no_seal:nothing
