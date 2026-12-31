@@ -354,7 +354,7 @@ def _strip_result(strip: np.ndarray, trail: list[SealEvent], result: coach.Jutsu
 
     def fit(x_r):
         """The seals at the largest size that fits up to x_r: (items, width, gap)."""
-        for size in (SEAL_PX, 18, 15, 13):
+        for size in (SEAL_PX, 18, 15, 13, 12, 11):
             gap = max(4, size // 3)                       # between one seal's score and the next seal
             items = [(text_sprite(SEAL_ZH[ev.seal], size, color),
                       text_sprite(score_text(v), max(11, size * 3 // 5), score_color(v), True, 1))
