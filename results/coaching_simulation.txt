@@ -1,0 +1,45 @@
+== leave one person out, rules fitted with the current code
+input       frames    >=85    >=75
+correct       9966   86.0%   89.6%
+up            9731    0.9%    3.1%
+apart         9731    2.0%    3.7%
+share >=85 by seal:  correct       up    apart
+rat                      79%       0%       0%
+ox                       99%       0%       0%
+tiger                    80%       0%       0%
+hare                     87%       0%       0%
+dragon                   91%       8%      22%
+snake                    95%       0%       0%
+horse                    92%       0%       0%
+ram                      85%       0%       0%
+monkey                   96%       0%       0%
+bird                     75%       0%       0%
+dog                      80%       3%       0%
+boar                     75%       0%       0%
+
+== near misses, share scoring >=75 (leave one person out)
+sample                    frames   before    after
+correct seal                9966    99.3%    89.1%
+one finger wrong            9784    99.3%    31.9%
+fingertip lifted            9225    99.2%    15.4%
+one hand turned             9857    19.0%     0.6%
+hand of another seal        9731    56.8%     4.0%
+
+== rule files in the repo (used by the app; NOT held out)
+input       frames    >=85    >=75
+correct       9966   99.5%   99.6%
+up            9731    1.8%    3.5%
+apart         9731    4.4%    5.4%
+share >=85 by seal:  correct       up    apart
+rat                     100%       0%       0%
+ox                       99%       0%       0%
+tiger                   100%       0%       0%
+hare                     99%       0%       0%
+dragon                  100%      13%      48%
+snake                   100%       0%       0%
+horse                   100%       0%       0%
+ram                     100%       0%       0%
+monkey                   99%       0%       0%
+bird                     98%       0%       0%
+dog                     100%       7%       0%
+boar                     99%       0%       0%

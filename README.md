@@ -30,7 +30,7 @@ All results are on people the classifier was not trained on.
 ± is the standard deviation over persons. A mistake also counts as rejected when the jutsu is not recognized
 at all, so the last-but-one row does not mean that MediaPipe judges mistakes better. The first row does not
 involve the classifier. The scoring rules were fitted on data that includes the tested persons, so the
-jutsu results may be optimistic.
+jutsu results may be optimistic. The numbers behind every table are in [results/](results/README.md).
 
 ## 1. Installation
 
@@ -95,6 +95,18 @@ A jutsu succeeds when its total score is at least 75:
 
 The recorded landmarks and labels are in this repository, so no webcam or video is needed. Run everything from
 the repository root. Training uses an NVIDIA GPU by default.
+
+**Hand detection** (a few seconds):
+
+```
+python experiments/evaluation/hand_detection.py
+```
+
+**Seal classification**, leave-one-person-out (60 models, about 3 minutes on an RTX 4050 laptop):
+
+```
+python experiments/evaluation/leave_one_person_out.py
+```
 
 **Coaching score simulation** (a few minutes on a CPU):
 
@@ -199,8 +211,11 @@ root/
 ├── models/                         # trained classifiers and scoring rules
 │
 ├── experiments/
+│   ├── evaluation/                 # hand detection and leave-one-person-out tests
 │   ├── coaching/                   # simulation of the coaching score
 │   └── wilor/                      # comparison of WiLoR and MediaPipe
+│
+├── results/                        # result files for each table of the report
 │
 ├── docs/                           # guides in Chinese
 │   ├── coaching.md                 # coaching mode and scoring
